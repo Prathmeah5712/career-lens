@@ -56,6 +56,3 @@ GROQ_API_KEY=your_key_here
 ```
 streamlit run app.py
 ```
-
-## 👤 Author
-**Prathmesh Sawant** – [LinkedIn](your-linkedin-link)
