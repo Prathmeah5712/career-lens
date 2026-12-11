@@ -1,0 +1,35 @@
+# CareerLens 🎓 – AI Student Career Analyzer
+
+An AI-powered web app that analyzes a student's profile and generates a complete career report.
+
+🔗 **Live App:** Coming soon
+
+## ✨ Features
+- **Professional Profile Summary** – a short LinkedIn-style introduction
+- **Technical Skills** – organized list of the student's current skills
+- **Job Role Recommendations** – 3 suitable roles with reasons
+- **Skill Gap Analysis** – skills needed for the recommended roles
+- **6-Month Learning Roadmap** – month-wise plan with projects
+- **Downloadable Report** – full analysis as a text file
+
+## 🛠️ Tech Stack
+- **Python**
+- **LangChain (LCEL)** – prompt | model | parser chains
+- **Groq API** – fast LLM inference (gpt-oss-120b)
+- **Streamlit** – web interface
+
+## 🔗 How It Works
+Five LangChain chains run one after another. Each chain uses the output of the previous one:
+
+Profile → Skills → Job Roles → Skill Gaps → Roadmap
+
+## 📸 Screenshots
+![Home](screenshots/home.png)
+![Report](screenshots/report.png)
+
+## 📂 Project Files
+- `app.py` – Streamlit web app
+- `AI_Career_Counsellor.ipynb` – Google Colab notebook version
+
+## 🚀 Run Locally
+1. Clone the repo
