@@ -24,12 +24,38 @@ Five LangChain chains run one after another. Each chain uses the output of the p
 Profile → Skills → Job Roles → Skill Gaps → Roadmap
 
 ## 📸 Screenshots
-![Home](screenshots/home.png)
-![Report](screenshots/report.png)
+
+### Home
+![Home](homePNG.png)
+
+### Career Report
+![Report](report.png)
 
 ## 📂 Project Files
 - `app.py` – Streamlit web app
 - `AI_Career_Counsellor.ipynb` – Google Colab notebook version
 
 ## 🚀 Run Locally
+
 1. Clone the repo
+```
+git clone https://github.com/Prathmeah5712/career-lens.git
+```
+
+2. Install packages
+```
+pip install -r requirements.txt
+```
+
+3. Create a `.env` file and add your key
+```
+GROQ_API_KEY=your_key_here
+```
+
+4. Run the app
+```
+streamlit run app.py
+```
+
+## 👤 Author
+**Prathmesh Sawant** – [LinkedIn](your-linkedin-link)
